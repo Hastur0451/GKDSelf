@@ -1,0 +1,30 @@
+{
+  "name": "my-gkd-subscription",
+  "version": "0.0.1",
+  "type": "module",
+  "scripts": {
+    "format": "prettier --cache --write --ignore-unknown .",
+    "lint": "eslint --cache --fix .",
+    "check": "tsc --noEmit && tsx ./scripts/check.ts",
+    "build": "tsc --noEmit && tsx ./scripts/build.ts"
+  },
+  "dependencies": {
+    "@gkd-kit/api": "0.9.3",
+    "@gkd-kit/define": "0.0.1",
+    "@gkd-kit/tools": "0.8.0",
+    "json5": "^2.2.3"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@types/node": "^22.0.0",
+    "eslint": "^10.0.0",
+    "eslint-config-prettier": "^10.1.0",
+    "eslint-plugin-prettier": "^5.5.0",
+    "eslint-plugin-unused-imports": "^4.4.0",
+    "jiti": "^2.7.0",
+    "prettier": "^3.5.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.8.0",
+    "typescript-eslint": "^8.26.0"
+  }
+}
